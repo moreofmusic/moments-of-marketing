@@ -23,7 +23,7 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ['/api/'],
       },
     ],
-    sitemap: 'https://momagency.com/sitemap.xml',
-    host: 'https://momagency.com',
+    sitemap: 'https://momentsofmarketing.com/sitemap.xml',
+    host: 'https://momentsofmarketing.com',
   };
 }

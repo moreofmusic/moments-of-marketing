@@ -457,61 +457,6 @@ html.light .page-hero-title:hover {
   filter: drop-shadow(0 0 10px rgba(0, 0, 0, 0.15));
 }
 
-/* More of Music Portal Monochrome Variant */
-.page-hero-title-mono {
-  display: inline-block;
-  position: relative;
-  font-weight: 900;
-  text-transform: none;
-  letter-spacing: -0.025em;
-  padding-bottom: 0.2em;
-  margin-bottom: -0.2em;
-  padding-right: 0.1em;
-  overflow: visible;
-  cursor: default;
-  background-image: linear-gradient(
-    115deg,
-    #ffffff 0%,
-    #ffffff 35%,
-    #a1a1aa 48%,
-    #d4d4d8 52%,
-    #ffffff 65%,
-    #ffffff 100%
-  );
-  background-size: 250% 100%;
-  background-position: 0% 0%;
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  transition: background-position 0.8s cubic-bezier(0.16, 1, 0.3, 1),
-              filter 0.4s ease;
-}
-
-.page-hero-title-mono:hover {
-  background-position: -120% 0%;
-  filter: drop-shadow(0 0 14px rgba(255, 255, 255, 0.25));
-}
-
-html.light .page-hero-title-mono {
-  background-image: linear-gradient(
-    115deg,
-    #09090b 0%,
-    #09090b 35%,
-    #52525b 48%,
-    #71717a 52%,
-    #09090b 65%,
-    #09090b 100%
-  );
-  background-size: 250% 100%;
-  background-position: 0% 0%;
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-
-html.light .page-hero-title-mono:hover {
-  background-position: -120% 0%;
-  filter: drop-shadow(0 0 10px rgba(0, 0, 0, 0.15));
-}
-
 /* Section H2 Headings */
 .section-title {
   display: inline-block;

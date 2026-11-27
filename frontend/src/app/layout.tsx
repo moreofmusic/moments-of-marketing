@@ -3,7 +3,7 @@ import './globals.css';
 import { ThemeProvider } from '../context/ThemeContext';
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://momagency.com'),
+  metadataBase: new URL('https://momentsofmarketing.com'),
   title: {
     default: 'Moments of Marketing (MOM) | Creating Moments. Building Brands. Driving Growth.',
     template: '%s | Moments of Marketing (MOM)',
@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   description:
     'Partner with Moments of Marketing to build distinctive brands, create engaging digital experiences, and drive measurable growth through strategic marketing, creative execution, and performance insights. Reach us at +91 9226042236 or contact@momagency.com.',
   applicationName: 'Moments of Marketing',
-  authors: [{ name: 'Moments of Marketing Team', url: 'https://momagency.com' }],
+  authors: [{ name: 'Moments of Marketing Team', url: 'https://momentsofmarketing.com' }],
   generator: 'Next.js 15',
   keywords: [
     'Moments of Marketing',
@@ -44,17 +44,17 @@ export const metadata: Metadata = {
     telephone: false,
   },
   alternates: {
-    canonical: 'https://momagency.com',
+    canonical: 'https://momentsofmarketing.com',
   },
   openGraph: {
     title: 'Moments of Marketing (MOM) | Creating Moments. Building Brands. Driving Growth.',
     description:
       'Partner with Moments of Marketing to build distinctive brands, create engaging digital experiences, and drive measurable growth through strategic marketing, creative execution, and performance insights.',
-    url: 'https://momagency.com',
+    url: 'https://momentsofmarketing.com',
     siteName: 'Moments of Marketing (MOM)',
     images: [
       {
-        url: 'https://momagency.com/og-image.png',
+        url: 'https://momentsofmarketing.com/og-image.png',
         width: 1200,
         height: 630,
         alt: 'Moments of Marketing (MOM) — Creating Moments. Building Brands. Driving Growth.',
@@ -68,7 +68,7 @@ export const metadata: Metadata = {
     title: 'Moments of Marketing (MOM) | Creating Moments. Building Brands. Driving Growth.',
     description:
       'Partner with Moments of Marketing to build distinctive brands, create engaging digital experiences, and drive measurable growth.',
-    images: ['https://momagency.com/og-image.png'],
+    images: ['https://momentsofmarketing.com/og-image.png'],
     creator: '@momagency',
   },
   robots: {
@@ -94,7 +94,7 @@ const masterSchema = {
   '@graph': [
     {
       '@type': ['Organization', 'ProfessionalService'],
-      '@id': 'https://momagency.com/#organization',
+      '@id': 'https://momentsofmarketing.com/#organization',
       name: 'Moments of Marketing',
       alternateName: [
         'MOM',
@@ -102,13 +102,13 @@ const masterSchema = {
         'MOM Agency',
         'More of Marketing',
       ],
-      url: 'https://momagency.com',
+      url: 'https://momentsofmarketing.com',
       logo: {
         '@type': 'ImageObject',
-        url: 'https://momagency.com/mom-logo-moments-of-marketing.png',
+        url: 'https://momentsofmarketing.com/mom-logo-moments-of-marketing.png',
         caption: 'Moments of Marketing Logo',
       },
-      image: 'https://momagency.com/mom-logo-moments-of-marketing.png',
+      image: 'https://momentsofmarketing.com/mom-logo-moments-of-marketing.png',
       description:
         'Moments of Marketing (MOM) creates moments, builds distinctive brands, and drives measurable growth through strategic marketing, creative execution, and performance insights for B2B enterprises and B2C consumer brands.',
       telephone: '+91-9226042236',
@@ -162,10 +162,10 @@ const masterSchema = {
     },
     {
       '@type': 'WebSite',
-      '@id': 'https://momagency.com/#website',
-      url: 'https://momagency.com',
+      '@id': 'https://momentsofmarketing.com/#website',
+      url: 'https://momentsofmarketing.com',
       name: 'Moments of Marketing',
-      publisher: { '@id': 'https://momagency.com/#organization' },
+      publisher: { '@id': 'https://momentsofmarketing.com/#organization' },
     },
   ],
 };

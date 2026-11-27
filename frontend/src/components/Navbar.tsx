@@ -9,17 +9,12 @@ import { useTheme } from '../context/ThemeContext';
 
 interface NavbarProps {
   onOpenLeadModal?: () => void;
-  activeEntity?: 'marketing' | 'music';
-  onSelectEntity?: (entity: 'marketing' | 'music') => void;
-  onBackToGateway?: () => void;
   marketingTab?: 'home' | 'about' | 'services' | 'contact';
   onSelectMarketingTab?: (tab: 'home' | 'about' | 'services' | 'contact') => void;
 }
 
 export default function Navbar({
   onOpenLeadModal,
-  activeEntity = 'marketing',
-  onBackToGateway,
 }: NavbarProps) {
   const router = useRouter();
   const pathname = usePathname();
@@ -27,11 +22,9 @@ export default function Navbar({
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const { theme, toggleTheme, mounted } = useTheme();
 
-  const isMusic = activeEntity === 'music' || pathname === '/music';
-
   // Determine active tab directly from current route
   let currentTab = 'the-company';
-  if (pathname === '/the-company' || pathname === '/about' || pathname === '/home') currentTab = 'the-company';
+  if (pathname === '/' || pathname === '/the-company' || pathname === '/about' || pathname === '/home') currentTab = 'the-company';
   else if (pathname === '/services') currentTab = 'services';
   else if (pathname === '/contact') currentTab = 'contact';
 
@@ -45,16 +38,9 @@ export default function Navbar({
   }, []);
 
   const marketingTabs: { id: string; path: string; label: string }[] = [
-    { id: 'the-company', path: '/the-company', label: 'THE COMPANY' },
+    { id: 'the-company', path: '/', label: 'THE COMPANY' },
     { id: 'services', path: '/services', label: 'SERVICES' },
     { id: 'contact', path: '/contact', label: 'CONTACT' },
-  ];
-
-  const musicNavLinks = [
-    { id: 'services', label: 'SOUND DESKS', href: '#services' },
-    { id: 'roster', label: 'ROSTER', href: '#roster' },
-    { id: 'approach', label: 'STUDIO PROCESS', href: '#approach' },
-    { id: 'contact', label: 'CONTACT', href: '#contact' },
   ];
 
   return (
@@ -76,10 +62,10 @@ export default function Navbar({
             <Link
               href="/"
               className="flex items-center group py-0.5 flex-shrink-0 cursor-pointer text-left"
-              title="MOM - Moments of Marketing & More of Music"
+              title="MOM - Moments of Marketing"
             >
               <img
-                src={isMusic ? '/mom-logo-more-of-music.png' : '/mom-logo-moments-of-marketing.png'}
+                src="/mom-logo-moments-of-marketing.png"
                 alt="MOM Moments of Marketing Logo"
                 suppressHydrationWarning
                 className={`h-10 sm:h-12 md:h-14 lg:h-[56px] w-auto object-contain flex-shrink-0 transition-all duration-300 group-hover:scale-105 ${
@@ -91,44 +77,29 @@ export default function Navbar({
 
           {/* ================= RIGHT-ALIGNED NAVIGATION & UTILITY CONTROLS ================= */}
           <div className="flex items-center gap-5 sm:gap-7 lg:gap-9 ml-auto flex-shrink-0">
-            {!isMusic ? (
-              <nav className="hidden lg:flex items-center">
-                <div className="flex items-center gap-7 xl:gap-9 flex-nowrap whitespace-nowrap">
-                  {marketingTabs.map((tab) => {
-                    const isActive = currentTab === tab.id;
-                    return (
-                      <Link
-                        key={tab.id}
-                        href={tab.path}
-                        className={`relative py-1 text-xs sm:text-[13px] font-extrabold tracking-[0.22em] uppercase transition-colors duration-300 cursor-pointer whitespace-nowrap ${
-                          isActive
-                            ? 'dark:text-white text-zinc-950 font-black'
-                            : 'dark:text-zinc-400 text-zinc-500 dark:hover:text-white hover:text-zinc-950'
-                        }`}
-                      >
-                        <span>{tab.label}</span>
-                        {isActive && (
-                          <span className="absolute -bottom-1 left-0 right-0 h-[2px] bg-zinc-950 dark:bg-white rounded-full animate-in fade-in duration-300" />
-                        )}
-                      </Link>
-                    );
-                  })}
-                </div>
-              </nav>
-            ) : (
-              /* MUSIC NAVIGATION */
-              <nav className="hidden lg:flex items-center gap-7">
-                {musicNavLinks.map((link) => (
-                  <a
-                    key={link.id}
-                    href={link.href}
-                    className="text-[12px] sm:text-[13px] font-extrabold tracking-[0.22em] uppercase transition-colors duration-300 py-1 dark:text-zinc-400 dark:hover:text-white text-zinc-500 hover:text-zinc-950"
-                  >
-                    {link.label}
-                  </a>
-                ))}
-              </nav>
-            )}
+            <nav className="hidden lg:flex items-center">
+              <div className="flex items-center gap-7 xl:gap-9 flex-nowrap whitespace-nowrap">
+                {marketingTabs.map((tab) => {
+                  const isActive = currentTab === tab.id;
+                  return (
+                    <Link
+                      key={tab.id}
+                      href={tab.path}
+                      className={`relative py-1 text-xs sm:text-[13px] font-extrabold tracking-[0.22em] uppercase transition-colors duration-300 cursor-pointer whitespace-nowrap ${
+                        isActive
+                          ? 'dark:text-white text-zinc-950 font-black'
+                          : 'dark:text-zinc-400 text-zinc-500 dark:hover:text-white hover:text-zinc-950'
+                      }`}
+                    >
+                      <span>{tab.label}</span>
+                      {isActive && (
+                        <span className="absolute -bottom-1 left-0 right-0 h-[2px] bg-zinc-950 dark:bg-white rounded-full animate-in fade-in duration-300" />
+                      )}
+                    </Link>
+                  );
+                })}
+              </div>
+            </nav>
 
             {/* ================= RIGHT UTILITY CONTROLS ================= */}
             <div className="flex items-center gap-2 sm:gap-3 flex-shrink-0">
@@ -185,40 +156,25 @@ export default function Navbar({
       {mobileMenuOpen && (
         <div className="lg:hidden mt-3 mx-4 p-5 rounded-2xl border border-black/5 dark:border-white/10 dark:bg-black/80 bg-white/85 backdrop-blur-2xl shadow-[0_16px_40px_rgba(0,0,0,0.3)] animate-in fade-in">
           <div className="flex flex-col gap-2.5">
-            {!isMusic ? (
-              /* Mobile Tabs for Moments of Marketing */
-              <div className="flex flex-col gap-2 py-2">
-                {marketingTabs.map((tab) => {
-                  const isActive = currentTab === tab.id;
-                  return (
-                    <Link
-                      key={tab.id}
-                      href={tab.path}
-                      onClick={() => setMobileMenuOpen(false)}
-                      className={`w-full py-3 px-4 rounded-xl text-xs sm:text-sm font-extrabold uppercase tracking-[0.2em] text-center transition-all cursor-pointer ${
-                        isActive
-                          ? 'bg-zinc-950 text-white dark:bg-white dark:text-black shadow-md'
-                          : 'border border-zinc-300 dark:border-white/15 dark:text-zinc-200 text-zinc-800 hover:bg-zinc-100 dark:hover:bg-white/10'
-                      }`}
-                    >
-                      {tab.label}
-                    </Link>
-                  );
-                })}
-              </div>
-            ) : (
-              /* Music Navigation Links */
-              musicNavLinks.map((link) => (
-                <a
-                  key={link.id}
-                  href={link.href}
-                  onClick={() => setMobileMenuOpen(false)}
-                  className="text-xs font-extrabold tracking-[0.22em] uppercase dark:text-zinc-300 dark:hover:text-white dark:border-white/[0.05] text-zinc-700 hover:text-zinc-950 py-2.5 border-b border-zinc-200"
-                >
-                  {link.label}
-                </a>
-              ))
-            )}
+            <div className="flex flex-col gap-2 py-2">
+              {marketingTabs.map((tab) => {
+                const isActive = currentTab === tab.id;
+                return (
+                  <Link
+                    key={tab.id}
+                    href={tab.path}
+                    onClick={() => setMobileMenuOpen(false)}
+                    className={`w-full py-3 px-4 rounded-xl text-xs sm:text-sm font-extrabold uppercase tracking-[0.2em] text-center transition-all cursor-pointer ${
+                      isActive
+                        ? 'bg-zinc-950 text-white dark:bg-white dark:text-black shadow-md'
+                        : 'border border-zinc-300 dark:border-white/15 dark:text-zinc-200 text-zinc-800 hover:bg-zinc-100 dark:hover:bg-white/10'
+                    }`}
+                  >
+                    {tab.label}
+                  </Link>
+                );
+              })}
+            </div>
 
             <div className="pt-3 flex flex-col gap-2.5 border-t border-zinc-200 dark:border-white/10">
               <div className="grid grid-cols-3 gap-2">

@@ -191,7 +191,7 @@ export default function ContactSection({ preselectedService }: ContactSectionPro
 
             <div className="p-6 rounded-2xl border border-zinc-200 dark:border-white/10 text-center dark:bg-white/[0.01] bg-white shadow-sm">
               <span className="text-xs tracking-widest uppercase font-bold dark:text-white text-zinc-950 block font-display">
-                Moments of Marketing &bull; More of Music
+                Moments of Marketing
               </span>
               <p className="text-xs dark:text-zinc-400 text-zinc-600 font-light mt-1">
                 Creating Moments. Building Brands. <span className="whitespace-nowrap">Driving Growth.</span>
@@ -333,7 +333,6 @@ export default function ContactSection({ preselectedService }: ContactSectionPro
                       <option value="Email & WhatsApp Marketing">Email &amp; WhatsApp Marketing</option>
                       <option value="Influencer & Activations">Influencer &amp; Activations</option>
                       <option value="Marketing Strategy & Consulting">Marketing Strategy &amp; Consulting</option>
-                      <option value="Sonic Branding (More of Music)">Sonic Branding (More of Music)</option>
                     </select>
                   </div>
 

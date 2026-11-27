@@ -246,7 +246,6 @@ export default function LeadCaptureModal({
                   <option value="Email & WhatsApp Marketing">08. Email &amp; WhatsApp</option>
                   <option value="Influencer Marketing & Brand Activations">09. Influencer Marketing</option>
                   <option value="Marketing Strategy & Consulting">10. Marketing Strategy</option>
-                  <option value="More of Music - Audio Studio">11. More of Music (Audio Studio)</option>
                 </select>
               </div>
 

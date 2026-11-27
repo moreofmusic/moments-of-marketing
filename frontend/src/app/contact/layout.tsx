@@ -5,17 +5,17 @@ export const metadata: Metadata = {
   description:
     'Ready to boost visibility, drive qualified enquiries, or sharpen your digital presence? MOM is here to help you move forward with clarity. Reach us on WhatsApp at +91 9226042236 or contact@momagency.com.',
   alternates: {
-    canonical: 'https://momagency.com/contact',
+    canonical: 'https://momentsofmarketing.com/contact',
   },
   openGraph: {
     title: "Contact | Moments of Marketing (MOM) — Let's Make Your Next Moment Count",
     description:
       'Ready to boost visibility, drive qualified enquiries, or sharpen your digital presence? MOM is here to help you move forward with clarity. Reach us on WhatsApp at +91 9226042236 or contact@momagency.com.',
-    url: 'https://momagency.com/contact',
+    url: 'https://momentsofmarketing.com/contact',
     siteName: 'Moments of Marketing (MOM)',
     images: [
       {
-        url: 'https://momagency.com/mom-logo-moments-of-marketing.png',
+        url: 'https://momentsofmarketing.com/mom-logo-moments-of-marketing.png',
         width: 1200,
         height: 630,
         alt: 'Moments of Marketing — Contact',
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     title: 'Contact | Moments of Marketing (MOM)',
     description:
       'Contact Moments of Marketing. Reach us via phone/WhatsApp at +91 9226042236 or contact@momagency.com.',
-    images: ['https://momagency.com/mom-logo-moments-of-marketing.png'],
+    images: ['https://momentsofmarketing.com/mom-logo-moments-of-marketing.png'],
   },
 };
 
