@@ -108,7 +108,7 @@ export default function Navbar({
                 href="https://wa.me/919226042236?text=Hi%20MOM%20Team%2C%20I%20visited%20your%20website%20and%20want%20to%20connect."
                 target="_blank"
                 rel="noreferrer"
-                className="p-2 sm:p-2.5 rounded-full border border-black/10 dark:border-white/10 dark:bg-white/[0.05] bg-black/[0.03] backdrop-blur-xl hover:border-zinc-400 dark:hover:border-white/30 hover:bg-black/5 dark:hover:bg-white/10 flex items-center justify-center transition-all hover:scale-105 active:scale-95 shadow-xs"
+                className="w-9 h-9 sm:w-10 sm:h-10 rounded-full border border-black/10 dark:border-white/10 dark:bg-white/[0.05] bg-black/[0.03] backdrop-blur-xl hover:border-zinc-400 dark:hover:border-white/30 hover:bg-black/5 dark:hover:bg-white/10 flex items-center justify-center transition-all hover:scale-105 active:scale-95 shadow-xs"
                 title="Message Us (+91 9226042236)"
                 aria-label="Message"
               >
@@ -154,7 +154,7 @@ export default function Navbar({
 
       {/* ================= MOBILE DRAWER ================= */}
       {mobileMenuOpen && (
-        <div className="lg:hidden mt-3 mx-4 p-5 rounded-2xl border border-black/5 dark:border-white/10 dark:bg-black/80 bg-white/85 backdrop-blur-2xl shadow-[0_16px_40px_rgba(0,0,0,0.3)] animate-in fade-in">
+        <div className="lg:hidden mt-3 mx-3 sm:mx-4 p-4 sm:p-5 rounded-2xl border border-black/5 dark:border-white/10 dark:bg-black/80 bg-white/85 backdrop-blur-2xl shadow-[0_16px_40px_rgba(0,0,0,0.3)] animate-in fade-in">
           <div className="flex flex-col gap-2.5">
             <div className="flex flex-col gap-2 py-2">
               {marketingTabs.map((tab) => {
@@ -177,43 +177,48 @@ export default function Navbar({
             </div>
 
             <div className="pt-3 flex flex-col gap-2.5 border-t border-zinc-200 dark:border-white/10">
-              <div className="grid grid-cols-3 gap-2">
+              <div className="grid grid-cols-3 gap-1.5 sm:gap-2">
                 <a
                   href="https://wa.me/919226042236?text=Hi%20MOM%20Team%2C%20I%20visited%20your%20website%20and%20want%20to%20connect."
                   target="_blank"
                   rel="noreferrer"
-                  className="py-2 px-1 rounded-lg border border-zinc-300 dark:border-white/10 flex items-center justify-center gap-1.5 text-[11px] font-mono dark:text-white text-zinc-900 font-bold hover:bg-zinc-100 dark:hover:bg-white/5 transition-colors"
+                  className="py-2 px-1 rounded-lg border border-zinc-300 dark:border-white/10 flex items-center justify-center gap-1 text-[10px] sm:text-[11px] font-mono dark:text-white text-zinc-900 font-bold hover:bg-zinc-100 dark:hover:bg-white/5 transition-colors whitespace-nowrap"
                 >
                   <MessageCircle className="w-3.5 h-3.5 text-zinc-900 dark:text-white flex-shrink-0" />
                   <span>Message</span>
                 </a>
                 <a
                   href="tel:+919226042236"
-                  className="py-2 px-1 rounded-lg border border-zinc-300 dark:border-white/10 flex items-center justify-center gap-1.5 text-[11px] font-mono dark:text-zinc-300 text-zinc-700 hover:bg-zinc-100 dark:hover:bg-white/5 transition-colors"
+                  className="py-2 px-1 rounded-lg border border-zinc-300 dark:border-white/10 flex items-center justify-center gap-1 text-[10px] sm:text-[11px] font-mono dark:text-zinc-300 text-zinc-700 hover:bg-zinc-100 dark:hover:bg-white/5 transition-colors whitespace-nowrap"
                 >
-                  <Phone className="w-3.5 h-3.5" />
+                  <Phone className="w-3.5 h-3.5 flex-shrink-0" />
                   <span>Call Us</span>
                 </a>
                 <a
                   href="mailto:contact@momagency.com"
-                  className="py-2 px-1 rounded-lg border border-zinc-300 dark:border-white/10 flex items-center justify-center gap-1.5 text-[11px] font-mono dark:text-zinc-300 text-zinc-700 hover:bg-zinc-100 dark:hover:bg-white/5 transition-colors"
+                  className="py-2 px-1 rounded-lg border border-zinc-300 dark:border-white/10 flex items-center justify-center gap-1 text-[10px] sm:text-[11px] font-mono dark:text-zinc-300 text-zinc-700 hover:bg-zinc-100 dark:hover:bg-white/5 transition-colors whitespace-nowrap"
                 >
-                  <Mail className="w-3.5 h-3.5" />
+                  <Mail className="w-3.5 h-3.5 flex-shrink-0" />
                   <span>Email</span>
                 </a>
               </div>
 
-              <div className="flex items-center justify-between pt-1 text-[11px] font-mono dark:text-zinc-400 text-zinc-500">
+              <div className="flex flex-col items-center gap-1.5 sm:flex-row sm:justify-between pt-1.5 text-[11px] font-mono dark:text-zinc-400 text-zinc-500">
                 <a
                   href="https://instagram.com/momentsofmarketingofficial"
                   target="_blank"
                   rel="noreferrer"
-                  className="flex items-center gap-1.5 hover:underline"
+                  className="flex items-center gap-1.5 hover:underline whitespace-nowrap"
                 >
-                  <InstagramIcon className="w-3.5 h-3.5 stroke-current" />
+                  <InstagramIcon className="w-3.5 h-3.5 stroke-current flex-shrink-0" />
                   <span>@momentsofmarketingofficial</span>
                 </a>
-                <span>+91 9226042236</span>
+                <a
+                  href="tel:+919226042236"
+                  className="hover:underline whitespace-nowrap"
+                >
+                  +91 9226042236
+                </a>
               </div>
             </div>
 

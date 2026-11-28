@@ -362,11 +362,11 @@ export default function ContactPage() {
                     type="submit"
                     disabled={loading}
                     suppressHydrationWarning
-                    className="w-full py-3.5 rounded-xl bg-zinc-950 text-white dark:bg-white dark:text-black text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-2 hover:opacity-90 apple-btn-tactile shadow-md transition-all cursor-pointer disabled:opacity-50"
+                    className="w-full py-3.5 px-4 rounded-xl bg-zinc-950 text-white dark:bg-white dark:text-black text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-2 hover:opacity-90 apple-btn-tactile shadow-md transition-all cursor-pointer disabled:opacity-50 text-center"
                   >
                     <MessageCircle className="w-4 h-4 flex-shrink-0" />
                     <span>{loading ? 'Submitting...' : 'Submit Inquiry & Chat on WhatsApp'}</span>
-                    <ArrowRight className="w-4 h-4 ml-0.5" />
+                    <ArrowRight className="w-4 h-4 ml-0.5 flex-shrink-0" />
                   </button>
 
                   <p className="text-[11px] text-center text-zinc-500 pt-1">

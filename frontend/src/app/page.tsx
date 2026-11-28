@@ -137,7 +137,7 @@ export default function HomePage() {
                     Moments of Marketing
                   </span>
                 </div>
-                <span className="text-xs xs:text-sm sm:text-xl md:text-2xl lg:text-3xl xl:text-[36px] font-bold font-sans tracking-tight text-zinc-950 dark:text-white mt-3 sm:mt-5 md:mt-6 block leading-snug whitespace-nowrap">
+                <span className="text-sm sm:text-xl md:text-2xl lg:text-3xl xl:text-[36px] font-bold font-sans tracking-tight text-zinc-950 dark:text-white mt-3 sm:mt-5 md:mt-6 block leading-snug lg:whitespace-nowrap">
                   We Create Moments, Build Brands and Drive Growth.
                 </span>
               </h1>
@@ -247,16 +247,16 @@ export default function HomePage() {
               </div>
 
               {/* Desktop Connected Circular Process Flow with Animated Arrows - Perfectly Centered */}
-              <div className="hidden lg:flex items-center justify-center gap-2.5 xl:gap-4 py-4 mx-auto">
+              <div className="hidden lg:flex items-center justify-center gap-1.5 xl:gap-3 py-4 mx-auto">
                 {approachSteps.map((step, idx) => (
                   <React.Fragment key={step.name}>
-                    <div className="w-[160px] h-[160px] xl:w-[190px] xl:h-[190px] rounded-full border border-zinc-200 dark:border-white/10 bg-gradient-to-b from-zinc-50 to-zinc-100 dark:from-zinc-900/90 dark:to-zinc-950 shadow-md hover:shadow-[0_0_35px_rgba(255,255,255,0.12)] hover:border-zinc-400 dark:hover:border-white/50 hover:scale-105 transition-all duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] flex flex-col items-center justify-center p-3.5 xl:p-5 text-center group cursor-default relative flex-shrink-0 apple-reveal">
+                    <div className="w-[144px] h-[144px] xl:w-[180px] xl:h-[180px] rounded-full border border-zinc-200 dark:border-white/10 bg-gradient-to-b from-zinc-50 to-zinc-100 dark:from-zinc-900/90 dark:to-zinc-950 shadow-md hover:shadow-[0_0_35px_rgba(255,255,255,0.12)] hover:border-zinc-400 dark:hover:border-white/50 hover:scale-105 transition-all duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] flex flex-col items-center justify-center p-3 xl:p-5 text-center group cursor-default relative flex-shrink-0 apple-reveal">
                       <div className="absolute inset-0 rounded-full bg-zinc-500/0 group-hover:bg-zinc-500/[0.06] transition-colors duration-500 pointer-events-none" />
 
-                      <h3 className="text-sm xl:text-base font-bold font-display tracking-tight text-zinc-950 dark:text-white group-hover:text-zinc-600 dark:group-hover:text-zinc-200 transition-colors mb-1.5">
+                      <h3 className="text-xs xl:text-base font-bold font-display tracking-tight text-zinc-950 dark:text-white group-hover:text-zinc-600 dark:group-hover:text-zinc-200 transition-colors mb-1">
                         {step.name}
                       </h3>
-                      <p className="text-[10.5px] xl:text-[11.5px] text-zinc-600 dark:text-zinc-300 font-normal leading-[1.35] max-w-[130px] xl:max-w-[155px]">
+                      <p className="text-[10px] xl:text-[11.5px] text-zinc-600 dark:text-zinc-300 font-normal leading-[1.35] max-w-[116px] xl:max-w-[148px]">
                         {step.desc}
                       </p>
                     </div>
