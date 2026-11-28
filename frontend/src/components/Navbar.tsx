@@ -3,7 +3,7 @@
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { useRouter, usePathname } from 'next/navigation';
-import { Menu, X, Sun, Moon, MessageCircle, Phone, Mail } from 'lucide-react';
+import { Menu, X, Sun, Moon, MessageCircle, Phone, Mail, ArrowUpRight } from 'lucide-react';
 import InstagramIcon from './InstagramIcon';
 import { useTheme } from '../context/ThemeContext';
 
@@ -76,9 +76,9 @@ export default function Navbar({
           </div>
 
           {/* ================= RIGHT-ALIGNED NAVIGATION & UTILITY CONTROLS ================= */}
-          <div className="flex items-center gap-5 sm:gap-7 lg:gap-9 ml-auto flex-shrink-0">
+          <div className="flex items-center gap-4 sm:gap-6 lg:gap-7 xl:gap-9 ml-auto flex-shrink-0">
             <nav className="hidden lg:flex items-center">
-              <div className="flex items-center gap-7 xl:gap-9 flex-nowrap whitespace-nowrap">
+              <div className="flex items-center gap-6 xl:gap-9 flex-nowrap whitespace-nowrap">
                 {marketingTabs.map((tab) => {
                   const isActive = currentTab === tab.id;
                   return (
@@ -103,6 +103,16 @@ export default function Navbar({
 
             {/* ================= RIGHT UTILITY CONTROLS ================= */}
             <div className="flex items-center gap-2 sm:gap-3 flex-shrink-0">
+              {/* Go to More of Music */}
+              <a
+                href="https://moreofmusic.in"
+                className="hidden lg:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full border border-black/10 dark:border-white/15 dark:bg-white/[0.06] bg-black/[0.04] hover:bg-zinc-950 hover:text-white dark:hover:bg-white dark:hover:text-black text-[11px] font-extrabold tracking-[0.16em] uppercase transition-all duration-300 whitespace-nowrap shadow-xs group text-zinc-900 dark:text-white"
+                title="Go to More of Music (moreofmusic.in)"
+              >
+                <span>More of Music</span>
+                <ArrowUpRight className="w-3.5 h-3.5 flex-shrink-0 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+              </a>
+
               {/* Direct Message */}
               <a
                 href="https://wa.me/919226042236?text=Hi%20MOM%20Team%2C%20I%20visited%20your%20website%20and%20want%20to%20connect."
@@ -174,6 +184,14 @@ export default function Navbar({
                   </Link>
                 );
               })}
+              <a
+                href="https://moreofmusic.in"
+                onClick={() => setMobileMenuOpen(false)}
+                className="w-full py-3 px-4 rounded-xl border border-zinc-300 dark:border-white/20 dark:bg-white/[0.05] bg-zinc-100 text-xs sm:text-sm font-extrabold uppercase tracking-[0.2em] text-center flex items-center justify-center gap-2 dark:text-white text-zinc-950 hover:bg-zinc-200 dark:hover:bg-white/10 transition-all cursor-pointer"
+              >
+                <span>More of Music</span>
+                <ArrowUpRight className="w-4 h-4 flex-shrink-0" />
+              </a>
             </div>
 
             <div className="pt-3 flex flex-col gap-2.5 border-t border-zinc-200 dark:border-white/10">
